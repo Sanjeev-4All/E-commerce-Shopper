@@ -1,0 +1,130 @@
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 5vw 0;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo p {
+    color: #383838;
+    font-size: 46px;
+    font-weight: 700;
+}
+
+.footer-links {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    color: #252525;
+    font-size: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-links li {
+    cursor: pointer;
+}
+
+.footer-social-icon {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-icon-container {
+    padding: 10px;
+    padding-bottom: 6px;
+    background: #fbfbfb;
+    border: 1px solid #ebebeb;
+    border-radius: 8px;
+}
+
+.footer-icon-container img {
+    width: 32px;
+    height: 32px;
+}
+
+.footer-copyright {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    margin-bottom: 30px;
+    color: #1a1a1a;
+    font-size: 20px;
+    text-align: center;
+}
+
+.footer-copyright hr {
+    width: 80%;
+    border: none;
+    border-radius: 10px;
+    height: 3px;
+    background: #c7c7c7;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        gap: 30px;
+        padding-top: 40px;
+    }
+
+    .footer-logo p {
+        font-size: 32px;
+    }
+
+    .footer-links {
+        gap: 16px 24px;
+        font-size: 16px;
+        max-width: 90%;
+    }
+
+    .footer-copyright {
+        font-size: 15px;
+    }
+
+    .footer-icon-container img {
+        width: 26px;
+        height: 26px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        gap: 24px;
+        padding: 30px 16px 0;
+    }
+
+    .footer-logo {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .footer-logo p {
+        font-size: 28px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 12px;
+        font-size: 15px;
+    }
+
+    .footer-copyright {
+        gap: 16px;
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+
+    .footer-copyright hr {
+        width: 100%;
+    }
+}
